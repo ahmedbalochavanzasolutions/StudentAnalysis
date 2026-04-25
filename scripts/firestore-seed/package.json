@@ -1,0 +1,12 @@
+{
+  "name": "smart-homework-ai-firestore-seed",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "seed": "node seed-firestore.js"
+  },
+  "dependencies": {
+    "firebase-admin": "latest"
+  }
+}

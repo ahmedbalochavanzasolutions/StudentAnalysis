@@ -1,0 +1,501 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A00100010000000000000001 /* SmartHomeworkAIApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200010000000000000001 /* SmartHomeworkAIApp.swift */; };
+		A00100010000000000000002 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200010000000000000002 /* RootView.swift */; };
+		A00100010000000000000003 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200010000000000000003 /* AppDelegate.swift */; };
+		A00100010000000000000004 /* UserRole.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200010000000000000004 /* UserRole.swift */; };
+		A00100010000000000000005 /* AppUser.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200010000000000000005 /* AppUser.swift */; };
+		A00100010000000000000006 /* Homework.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200010000000000000006 /* Homework.swift */; };
+		A00100010000000000000007 /* Submission.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200010000000000000007 /* Submission.swift */; };
+		A00100010000000000000008 /* FirebaseManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200010000000000000008 /* FirebaseManager.swift */; };
+		A00100010000000000000009 /* AIHelperService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200010000000000000009 /* AIHelperService.swift */; };
+		A0010001000000000000000A /* Validators.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0020001000000000000000A /* Validators.swift */; };
+		A0010001000000000000000B /* AppStateViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0020001000000000000000B /* AppStateViewModel.swift */; };
+		A0010001000000000000000C /* AuthViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0020001000000000000000C /* AuthViewModel.swift */; };
+		A0010001000000000000000D /* TeacherDashboardViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0020001000000000000000D /* TeacherDashboardViewModel.swift */; };
+		A0010001000000000000000E /* StudentDashboardViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0020001000000000000000E /* StudentDashboardViewModel.swift */; };
+		A0010001000000000000000F /* ParentDashboardViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0020001000000000000000F /* ParentDashboardViewModel.swift */; };
+		A00100010000000000000010 /* UIComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200010000000000000010 /* UIComponents.swift */; };
+		A00100010000000000000011 /* AuthViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200010000000000000011 /* AuthViews.swift */; };
+		A00100010000000000000012 /* TeacherViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200010000000000000012 /* TeacherViews.swift */; };
+		A00100010000000000000013 /* StudentViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200010000000000000013 /* StudentViews.swift */; };
+		A00100010000000000000014 /* ParentViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200010000000000000014 /* ParentViews.swift */; };
+		EA3518D02F9BA55600247641 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = EA3518CF2F9BA55600247641 /* GoogleService-Info.plist */; };
+		EAEF618F2F9C082F007C650E /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = EAEF618E2F9C082F007C650E /* FirebaseAuth */; };
+		EAEF61912F9C082F007C650E /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = EAEF61902F9C082F007C650E /* FirebaseCore */; };
+		EAEF61932F9C082F007C650E /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = EAEF61922F9C082F007C650E /* FirebaseFirestore */; };
+		EAEF61952F9C082F007C650E /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = EAEF61942F9C082F007C650E /* FirebaseMessaging */; };
+		EAEF61972F9C082F007C650E /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = EAEF61962F9C082F007C650E /* FirebaseStorage */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A00200010000000000000001 /* SmartHomeworkAIApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmartHomeworkAIApp.swift; sourceTree = "<group>"; };
+		A00200010000000000000002 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		A00200010000000000000003 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		A00200010000000000000004 /* UserRole.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserRole.swift; sourceTree = "<group>"; };
+		A00200010000000000000005 /* AppUser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppUser.swift; sourceTree = "<group>"; };
+		A00200010000000000000006 /* Homework.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Homework.swift; sourceTree = "<group>"; };
+		A00200010000000000000007 /* Submission.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Submission.swift; sourceTree = "<group>"; };
+		A00200010000000000000008 /* FirebaseManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirebaseManager.swift; sourceTree = "<group>"; };
+		A00200010000000000000009 /* AIHelperService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIHelperService.swift; sourceTree = "<group>"; };
+		A0020001000000000000000A /* Validators.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Validators.swift; sourceTree = "<group>"; };
+		A0020001000000000000000B /* AppStateViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStateViewModel.swift; sourceTree = "<group>"; };
+		A0020001000000000000000C /* AuthViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthViewModel.swift; sourceTree = "<group>"; };
+		A0020001000000000000000D /* TeacherDashboardViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TeacherDashboardViewModel.swift; sourceTree = "<group>"; };
+		A0020001000000000000000E /* StudentDashboardViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudentDashboardViewModel.swift; sourceTree = "<group>"; };
+		A0020001000000000000000F /* ParentDashboardViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParentDashboardViewModel.swift; sourceTree = "<group>"; };
+		A00200010000000000000010 /* UIComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UIComponents.swift; sourceTree = "<group>"; };
+		A00200010000000000000011 /* AuthViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthViews.swift; sourceTree = "<group>"; };
+		A00200010000000000000012 /* TeacherViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TeacherViews.swift; sourceTree = "<group>"; };
+		A00200010000000000000013 /* StudentViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudentViews.swift; sourceTree = "<group>"; };
+		A00200010000000000000014 /* ParentViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParentViews.swift; sourceTree = "<group>"; };
+		A00200010000000000000015 /* SmartHomeworkAI.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SmartHomeworkAI.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		EA3518CF2F9BA55600247641 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A00300010000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EAEF61952F9C082F007C650E /* FirebaseMessaging in Frameworks */,
+				EAEF61912F9C082F007C650E /* FirebaseCore in Frameworks */,
+				EAEF618F2F9C082F007C650E /* FirebaseAuth in Frameworks */,
+				EAEF61972F9C082F007C650E /* FirebaseStorage in Frameworks */,
+				EAEF61932F9C082F007C650E /* FirebaseFirestore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A00400010000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				A00400010000000000000002 /* SmartHomeworkAI */,
+				A00400010000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A00400010000000000000002 /* SmartHomeworkAI */ = {
+			isa = PBXGroup;
+			children = (
+				EA3518CF2F9BA55600247641 /* GoogleService-Info.plist */,
+				A00200010000000000000001 /* SmartHomeworkAIApp.swift */,
+				A00200010000000000000002 /* RootView.swift */,
+				A00200010000000000000003 /* AppDelegate.swift */,
+				A00400010000000000000004 /* Models */,
+				A00400010000000000000005 /* Services */,
+				A00400010000000000000006 /* ViewModels */,
+				A00400010000000000000007 /* Views */,
+			);
+			path = SmartHomeworkAI;
+			sourceTree = "<group>";
+		};
+		A00400010000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A00200010000000000000015 /* SmartHomeworkAI.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A00400010000000000000004 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A00200010000000000000004 /* UserRole.swift */,
+				A00200010000000000000005 /* AppUser.swift */,
+				A00200010000000000000006 /* Homework.swift */,
+				A00200010000000000000007 /* Submission.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A00400010000000000000005 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A00200010000000000000008 /* FirebaseManager.swift */,
+				A00200010000000000000009 /* AIHelperService.swift */,
+				A0020001000000000000000A /* Validators.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A00400010000000000000006 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				A0020001000000000000000B /* AppStateViewModel.swift */,
+				A0020001000000000000000C /* AuthViewModel.swift */,
+				A0020001000000000000000D /* TeacherDashboardViewModel.swift */,
+				A0020001000000000000000E /* StudentDashboardViewModel.swift */,
+				A0020001000000000000000F /* ParentDashboardViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		A00400010000000000000007 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A00400010000000000000008 /* Auth */,
+				A00400010000000000000009 /* Teacher */,
+				A0040001000000000000000A /* Student */,
+				A0040001000000000000000B /* Parent */,
+				A0040001000000000000000C /* Common */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A00400010000000000000008 /* Auth */ = {
+			isa = PBXGroup;
+			children = (
+				A00200010000000000000011 /* AuthViews.swift */,
+			);
+			path = Auth;
+			sourceTree = "<group>";
+		};
+		A00400010000000000000009 /* Teacher */ = {
+			isa = PBXGroup;
+			children = (
+				A00200010000000000000012 /* TeacherViews.swift */,
+			);
+			path = Teacher;
+			sourceTree = "<group>";
+		};
+		A0040001000000000000000A /* Student */ = {
+			isa = PBXGroup;
+			children = (
+				A00200010000000000000013 /* StudentViews.swift */,
+			);
+			path = Student;
+			sourceTree = "<group>";
+		};
+		A0040001000000000000000B /* Parent */ = {
+			isa = PBXGroup;
+			children = (
+				A00200010000000000000014 /* ParentViews.swift */,
+			);
+			path = Parent;
+			sourceTree = "<group>";
+		};
+		A0040001000000000000000C /* Common */ = {
+			isa = PBXGroup;
+			children = (
+				A00200010000000000000010 /* UIComponents.swift */,
+			);
+			path = Common;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A00500010000000000000001 /* SmartHomeworkAI */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A00800010000000000000001 /* Build configuration list for PBXNativeTarget "SmartHomeworkAI" */;
+			buildPhases = (
+				A00300010000000000000001 /* Frameworks */,
+				A00600010000000000000001 /* Sources */,
+				A00600010000000000000002 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SmartHomeworkAI;
+			productName = SmartHomeworkAI;
+			productReference = A00200010000000000000015 /* SmartHomeworkAI.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A00000010000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					A00500010000000000000001 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = A00800010000000000000002 /* Build configuration list for PBXProject "SmartHomeworkAI" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A00400010000000000000001;
+			packageReferences = (
+				EAEF618D2F9C082F007C650E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
+			productRefGroup = A00400010000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A00500010000000000000001 /* SmartHomeworkAI */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A00600010000000000000002 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EA3518D02F9BA55600247641 /* GoogleService-Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A00600010000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00100010000000000000001 /* SmartHomeworkAIApp.swift in Sources */,
+				A00100010000000000000002 /* RootView.swift in Sources */,
+				A00100010000000000000003 /* AppDelegate.swift in Sources */,
+				A00100010000000000000004 /* UserRole.swift in Sources */,
+				A00100010000000000000005 /* AppUser.swift in Sources */,
+				A00100010000000000000006 /* Homework.swift in Sources */,
+				A00100010000000000000007 /* Submission.swift in Sources */,
+				A00100010000000000000008 /* FirebaseManager.swift in Sources */,
+				A00100010000000000000009 /* AIHelperService.swift in Sources */,
+				A0010001000000000000000A /* Validators.swift in Sources */,
+				A0010001000000000000000B /* AppStateViewModel.swift in Sources */,
+				A0010001000000000000000C /* AuthViewModel.swift in Sources */,
+				A0010001000000000000000D /* TeacherDashboardViewModel.swift in Sources */,
+				A0010001000000000000000E /* StudentDashboardViewModel.swift in Sources */,
+				A0010001000000000000000F /* ParentDashboardViewModel.swift in Sources */,
+				A00100010000000000000010 /* UIComponents.swift in Sources */,
+				A00100010000000000000011 /* AuthViews.swift in Sources */,
+				A00100010000000000000012 /* TeacherViews.swift in Sources */,
+				A00100010000000000000013 /* StudentViews.swift in Sources */,
+				A00100010000000000000014 /* ParentViews.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A00A00010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.SmartHomeworkAI;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A00A00010000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.SmartHomeworkAI;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A00A00010000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = BF7TB3GN37;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+			};
+			name = Debug;
+		};
+		A00A00010000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = BF7TB3GN37;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A00800010000000000000001 /* Build configuration list for PBXNativeTarget "SmartHomeworkAI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A00A00010000000000000001 /* Debug */,
+				A00A00010000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A00800010000000000000002 /* Build configuration list for PBXProject "SmartHomeworkAI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A00A00010000000000000003 /* Debug */,
+				A00A00010000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		EAEF618D2F9C082F007C650E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.12.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		EAEF618E2F9C082F007C650E /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EAEF618D2F9C082F007C650E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		EAEF61902F9C082F007C650E /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EAEF618D2F9C082F007C650E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		EAEF61922F9C082F007C650E /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EAEF618D2F9C082F007C650E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		EAEF61942F9C082F007C650E /* FirebaseMessaging */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EAEF618D2F9C082F007C650E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseMessaging;
+		};
+		EAEF61962F9C082F007C650E /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EAEF618D2F9C082F007C650E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = A00000010000000000000001 /* Project object */;
+}
